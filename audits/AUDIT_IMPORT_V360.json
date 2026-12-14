@@ -1,0 +1,4113 @@
+{
+ "generated": "2026-12-13",
+ "sources": {
+  "Allemagne": "Iron_Tide_Allemagne_V12_Budget_V3.60.xlsx",
+  "URSS": "Iron_Tide_URSS_V11_Budget_V3.60.xlsx",
+  "Commonwealth": "Iron_Tide_UK_CA_V1.1_Budget_V3.60.xlsx",
+  "Pologne": "Iron_Tide_Pologne_V1_Budget_V3.60.xlsx"
+ },
+ "counts": {
+  "Allemagne": 386,
+  "URSS": 233,
+  "Commonwealth": 314,
+  "Pologne": 59
+ },
+ "reusedIds": 528,
+ "newEntries": [
+  [
+   "Commonwealth",
+   "Char léger",
+   2,
+   "Light Tank Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   3,
+   "Matilda I (A11) *"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   4,
+   "Stuart I (Honey)"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   5,
+   "Stuart III"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   6,
+   "Stuart V"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   7,
+   "Stuart VI"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   8,
+   "M24 Chaffee *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   2,
+   "Cruiser Mk I (A9) *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   3,
+   "Cruiser Mk I (A9) CS **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   4,
+   "Cruiser Mk II (A10) *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   5,
+   "Cruiser Mk II (A10) CS **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   6,
+   "Cruiser Mk III (A13) **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   7,
+   "Cruiser Mk III (A13) CS **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   8,
+   "Cruiser Mk IV (A13 Mk II) *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   9,
+   "Covenanter"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   10,
+   "Crusader Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   11,
+   "Crusader Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   12,
+   "Matilda II"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   13,
+   "Matilda II CS *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   14,
+   "Valentine Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   15,
+   "Valentine Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   16,
+   "Valentine Mk IX *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   17,
+   "Valentine Mk XI *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   18,
+   "Valentine DD *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   19,
+   "Ram Mk I **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   20,
+   "Ram Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   21,
+   "Grant I"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   22,
+   "Grant II"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   23,
+   "Cavalier *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   24,
+   "Centaur *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   25,
+   "Centaur IV **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   26,
+   "Cromwell"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   27,
+   "Cromwell Mk VIII (CS) *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   28,
+   "Comet"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   29,
+   "Sherman II"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   30,
+   "Sherman III"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   31,
+   "Sherman V"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   32,
+   "Sherman DD *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   33,
+   "Sherman Crab *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   34,
+   "Sherman Dozer *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   35,
+   "Sherman Firefly Mk I/IV"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   36,
+   "Sherman Firefly Vc"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   37,
+   "Sherman Firefly DD ***"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   38,
+   "Sherman Firefly Tulip **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   39,
+   "Grizzly I *"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   40,
+   "Grizzly DD **"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   41,
+   "Grizzly Firefly (exp.) ***"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   2,
+   "Churchill III"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   3,
+   "Churchill IV"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   4,
+   "Churchill NA75 *"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   5,
+   "Churchill VII"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   6,
+   "Churchill VIII (CS) *"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   7,
+   "Churchill Black Prince (A43) ***"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   8,
+   "TOG II* ***"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   9,
+   "A33 Excelsior ***"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   10,
+   "Centurion Mk I **"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   11,
+   "Centurion Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   12,
+   "Centurion Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   13,
+   "Churchill Oke ***"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   14,
+   "Churchill Crocodile *"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   15,
+   "Churchill AVRE *"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   16,
+   "Churchill ARK *"
+  ],
+  [
+   "Commonwealth",
+   "Canon d'Assaut",
+   2,
+   "Churchill Crocodile *"
+  ],
+  [
+   "Commonwealth",
+   "Canon d'Assaut",
+   3,
+   "Churchill AVRE *"
+  ],
+  [
+   "Commonwealth",
+   "Canon d'Assaut",
+   4,
+   "Alecto I ***"
+  ],
+  [
+   "Commonwealth",
+   "Canon d'Assaut",
+   5,
+   "Ram Badger **"
+  ],
+  [
+   "Commonwealth",
+   "Canon d'Assaut",
+   6,
+   "A39 Tortoise ***"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   2,
+   "A39 Tortoise ***"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   3,
+   "Churchill Gun Carrier **"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   4,
+   "M10 (3-inch GMC)"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   5,
+   "Achilles"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   6,
+   "Archer *"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   7,
+   "Challenger (A30) *"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   8,
+   "Avenger (A30) **"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   9,
+   "Alecto II ***"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   10,
+   "Deacon *"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   11,
+   "2-pdr Portee *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   2,
+   "Ordnance QF 25-pounder"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   3,
+   "QF 3.7-inch Mountain Howitzer *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   4,
+   "BL 5.5-inch Medium Gun"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   5,
+   "BL 7.2-inch Howitzer *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   6,
+   "Ordnance SBML 2-inch Mortar"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   7,
+   "Ordnance ML 3-inch Mortar"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   8,
+   "Ordnance ML 4.2-inch Mortar"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   9,
+   "Land Mattress **"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   10,
+   "Universal Carrier 3-inch Mortar"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   11,
+   "Bishop *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   12,
+   "Sexton I"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   13,
+   "Sexton II"
+  ],
+  [
+   "Commonwealth",
+   "Formation Appui Feu",
+   14,
+   "M7 Priest *"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   2,
+   "Universal Carrier (MG)"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   3,
+   "Loyd Carrier"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   4,
+   "Morris CDSW"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   5,
+   "Morris C8 'Quad'"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   6,
+   "CMP FAT (Chevrolet C8A / Ford F8)"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   7,
+   "AEC Matador"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   8,
+   "Scammell Pioneer *"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   9,
+   "Crusader Gun Tractor *"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   10,
+   "Churchill ARV *"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   11,
+   "Ram ARV **"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   12,
+   "Willys Jeep"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   13,
+   "Austin Champ ***"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   14,
+   "Dodge WC 51/52"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   15,
+   "Austin K2/Y Ambulance"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   16,
+   "CMP 15-cwt (Chevrolet C15A / Ford F15)"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   17,
+   "Bedford OY"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   18,
+   "Bedford QL"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   19,
+   "Austin K5"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   20,
+   "CMP 60L (Ford F60L / Chevrolet C60L)"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   21,
+   "GMC CCKW 353"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   22,
+   "DUKW *"
+  ],
+  [
+   "Commonwealth",
+   "Transports et tracteurs",
+   23,
+   "Terrapin 8x8 *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   2,
+   "Deacon *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   3,
+   "2-pdr Portee *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   4,
+   "Ordnance QF 2-pounder"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   5,
+   "Ordnance QF 6-pounder"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   6,
+   "M1 57 mm AT Gun *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   7,
+   "Ordnance QF 17-pounder"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   8,
+   "QF 17/25-pounder Pheasant **"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti-char",
+   9,
+   "Ordnance QF 20-pounder (tracté, exp.) ***"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   2,
+   "Oerlikon 20 mm"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   3,
+   "Polsten 20 mm"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   4,
+   "Bofors 40 mm L/60"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   5,
+   "QF 3-inch 20 cwt *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   6,
+   "QF 3.7-inch AA"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   7,
+   "Morris C9/B Bofors Portee *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   8,
+   "Bedford OY Bofors Portee *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   9,
+   "Chevrolet C60 Bofors SP *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   10,
+   "Ford F60 Bofors SP *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   11,
+   "Crusader AA Mk I *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   12,
+   "Crusader AA Mk II *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   13,
+   "Crusader AA Mk III *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   14,
+   "Skink ***"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   15,
+   "Humber AA (20 mm) *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   16,
+   "Humber AA (Twin .50) *"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   17,
+   "Staghound AA (Twin .50) **"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   18,
+   "M15 CGMC (37 mm + .50) **"
+  ],
+  [
+   "Commonwealth",
+   "Formation Anti aérienne",
+   19,
+   "M16 MGMC (Quad .50) **"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   2,
+   "Universal Carrier (MG)"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   3,
+   "Stuart Kangaroo *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   4,
+   "Loyd Carrier"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   5,
+   "Windsor Carrier *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   6,
+   "Universal Carrier Wasp *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   7,
+   "Wasp Mk IIC *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   8,
+   "M3 Half-track *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   9,
+   "C15TA Armoured Truck"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   10,
+   "Priest Kangaroo **"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   11,
+   "Ram Kangaroo *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   12,
+   "Churchill Kangaroo **"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   13,
+   "Ram OP **"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   14,
+   "Buffalo IV (LVT-4) *"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   15,
+   "Saracen ***"
+  ],
+  [
+   "Commonwealth",
+   "Transports blindés",
+   16,
+   "Bobcat APC ***"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   2,
+   "Light Tank Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   3,
+   "M24 Chaffee *"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   4,
+   "Daimler Armoured Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   5,
+   "Humber Armoured Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   6,
+   "Staghound Mk I *"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   7,
+   "Daimler Dingo Scout Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   8,
+   "Fox Armoured Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   9,
+   "Otter Light Reconnaissance Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   10,
+   "Lynx Scout Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   11,
+   "White M3A1 Scout Car"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   12,
+   "Universal Carrier (MG)"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   13,
+   "Stuart Kangaroo *"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   14,
+   "LRDG Patrol Truck (MG) **"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   15,
+   "LRDG Gun Truck (20 mm) ***"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   16,
+   "LRDG Gun Truck (2-pdr portee) ***"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   17,
+   "LRDG Jeep **"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   18,
+   "SAS Jeep **"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   2,
+   "Albacore Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   3,
+   "Anson Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   4,
+   "Battle Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   5,
+   "Beaufort Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   6,
+   "Blenheim Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   7,
+   "Blenheim Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   8,
+   "Bolingbroke Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   9,
+   "Defiant Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   10,
+   "Gladiator Mk I/II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   11,
+   "Hampden Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   12,
+   "Hudson Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   13,
+   "Hudson Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   14,
+   "Hurricane Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   15,
+   "Hurricane Mk I (Trop)"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   16,
+   "Hurricane Mk IIA"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   17,
+   "Lysander Mk I/II/III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   18,
+   "Manchester Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   19,
+   "Martlet/Wildcat Mk I–VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   20,
+   "Maryland Mk I/II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   21,
+   "Skua Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   22,
+   "Spitfire Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   23,
+   "Spitfire Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   24,
+   "Spitfire PR PR Mk I/II (field)"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   25,
+   "Spitfire PR PR Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   26,
+   "Sunderland Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   27,
+   "Swordfish Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   28,
+   "Walrus Mk I/II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   29,
+   "Wellington Mk IC"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   30,
+   "Whirlwind Mk I ***"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   31,
+   "Whitley Mk V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   32,
+   "Auster AOP Mk V/VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   33,
+   "Hornet Mk I ***"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   34,
+   "Liberator Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   35,
+   "Liberator Mk VIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   36,
+   "Meteor F.1"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   37,
+   "Meteor F.3"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   38,
+   "Mitchell Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   39,
+   "Mosquito FB Mk XVIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   40,
+   "Mosquito NF Mk XIX"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   41,
+   "Mosquito NF Mk XVII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   42,
+   "Mosquito NF Mk XXX"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   43,
+   "Mosquito PR PR Mk XXXIV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   44,
+   "Mustang Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   45,
+   "Mustang Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   46,
+   "Mustang PR PR Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   47,
+   "Sea Otter ASR"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   48,
+   "Seafire Mk XV ***"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   49,
+   "Spitfire Mk 21"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   50,
+   "Spitfire Mk 22"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   51,
+   "Spitfire Mk IXe"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   52,
+   "Spitfire Mk XIVe"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   53,
+   "Spitfire Mk XVIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   54,
+   "Spitfire Mk XVIe"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   55,
+   "Spitfire PR PR Mk XIX"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   56,
+   "Sunderland Mk V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   57,
+   "Tempest Mk II ***"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   58,
+   "Tempest Mk V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   59,
+   "Tempest Mk V (strike)"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   60,
+   "Thunderbolt Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   61,
+   "Typhoon Mk IB (late)"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   62,
+   "Welkin Mk I ***"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   63,
+   "Wellington GR Mk XIV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   64,
+   "Airacobra Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   65,
+   "Auster AOP Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   66,
+   "Avenger Mk I/II/III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   67,
+   "Baltimore Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   68,
+   "Baltimore Mk II/III/IV/V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   69,
+   "Baltimore Mk II–V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   70,
+   "Barracuda Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   71,
+   "Beaufighter Mk IC"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   72,
+   "Beaufighter Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   73,
+   "Beaufighter TF Mk X"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   74,
+   "Beaufort Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   75,
+   "Boston/Havoc Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   76,
+   "Boston/Havoc Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   77,
+   "Canso A"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   78,
+   "Catalina Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   79,
+   "Catalina Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   80,
+   "Catalina Mk III/IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   81,
+   "Corsair Mk I–IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   82,
+   "Firefly Mk I ***"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   83,
+   "Halifax Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   84,
+   "Halifax Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   85,
+   "Halifax Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   86,
+   "Hellcat Mk I/II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   87,
+   "Hudson Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   88,
+   "Hudson Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   89,
+   "Hudson Mk V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   90,
+   "Hudson Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   91,
+   "Hurricane Mk IIB"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   92,
+   "Hurricane Mk IIC"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   93,
+   "Hurricane Mk IID"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   94,
+   "Hurricane Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   95,
+   "Kittyhawk Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   96,
+   "Kittyhawk Mk II/III/IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   97,
+   "Lancaster Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   98,
+   "Lancaster Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   99,
+   "Lancaster Mk X"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   100,
+   "Liberator Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   101,
+   "Liberator Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   102,
+   "Liberator Mk V"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   103,
+   "Marauder Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   104,
+   "Marauder Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   105,
+   "Mitchell Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   106,
+   "Mosquito FB Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   107,
+   "Mosquito FB Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   108,
+   "Mosquito NF Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   109,
+   "Mosquito NF Mk XII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   110,
+   "Mosquito NF Mk XIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   111,
+   "Mosquito PR PR Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   112,
+   "Mosquito PR PR Mk IV"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   113,
+   "Mosquito PR PR Mk IX"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   114,
+   "Mosquito PR PR Mk VIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   115,
+   "Mosquito PR PR Mk XVI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   116,
+   "Mustang Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   117,
+   "Mustang Mk IA"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   118,
+   "Mustang Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   119,
+   "Mustang PR PR Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   120,
+   "Seafire Mk I/II/III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   121,
+   "Spitfire Mk IXc"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   122,
+   "Spitfire Mk VI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   123,
+   "Spitfire Mk VII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   124,
+   "Spitfire Mk VIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   125,
+   "Spitfire Mk Vb"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   126,
+   "Spitfire Mk Vc"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   127,
+   "Spitfire Mk XII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   128,
+   "Spitfire PR PR Mk VII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   129,
+   "Spitfire PR PR Mk XI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   130,
+   "Spitfire PR PR Mk XIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   131,
+   "Stirling Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   132,
+   "Sunderland Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   133,
+   "Sunderland Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   134,
+   "Swordfish Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   135,
+   "Thunderbolt Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   136,
+   "Tomahawk Mk I/II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   137,
+   "Typhoon Mk IB"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   138,
+   "Ventura Mk I"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   139,
+   "Ventura Mk I/II (GR fit)"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   140,
+   "Ventura Mk II"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   141,
+   "Wellington GR Mk VIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   142,
+   "Wellington GR Mk XI"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   143,
+   "Wellington GR Mk XIII"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   144,
+   "Wellington Mk III"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   145,
+   "Wellington Mk X"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   2,
+   "TK-3 (tankette) *"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   3,
+   "TKS (tankette) *"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   4,
+   "TKS-D (canon 20 mm FK-A) **"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   5,
+   "7TP dw (double tourelle) **"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   6,
+   "7TP jw (monotourelle, Bofors 37 mm) *"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   7,
+   "Vickers E Typ A (double tourelle) **"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   8,
+   "10TP (prototype Christie) ***"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   9,
+   "14TP (prototype) ***"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   10,
+   "Renault FT-17 37ob*"
+  ],
+  [
+   "Pologne",
+   "Char léger",
+   11,
+   "Renault FT-17 MG*"
+  ],
+  [
+   "Pologne",
+   "Char moyen",
+   2,
+   "T-34/76 mod. 1943 hexagonal turret (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Char moyen",
+   3,
+   "T-34/85 mod. 1944 ZiS-S-53 (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Char lourd",
+   2,
+   "IS-2 mod. 1944 sloped front (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Chasseurs de Chars",
+   2,
+   "SU-85 (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Chasseurs de Chars",
+   3,
+   "SU-100 (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   2,
+   "Moździerz 81 mm wz.31 (Stokes-Brandt)"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   3,
+   "Moździerz 46 mm wz.36 **"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   4,
+   "Haubica 100 mm wz.14/19 (Škoda) *"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   5,
+   "Armata 105 mm wz.13 (Schneider) **"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   6,
+   "Haubica 120 mm wz.78 (Saint-Chamond) **"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   7,
+   "Haubica 155 mm wz.17 (Schneider) *"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   8,
+   "Armata 75 mm wz.97 (Schneider) *"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   9,
+   "SU-76M (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   10,
+   "ZiS-3 76mm (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   11,
+   "82mm Mortar (URSS)"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   12,
+   "120mm Mortar (URSS)"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   13,
+   "122mm M-30 (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   14,
+   "152mm ML-20 (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Formation Appui Feu",
+   15,
+   "BM-13 Katyusha (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   2,
+   "C7P (tracteur d'artillerie chenillé) *"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   3,
+   "Ursus A (camion) *"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   4,
+   "Polski Fiat 621 L (camion)"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   5,
+   "Polski Fiat 508 III (voiture d'état-major)"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   6,
+   "Studebaker US6 (URSS)"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   7,
+   "GAZ-64/67 (URSS)"
+  ],
+  [
+   "Pologne",
+   "Transports et tracteurs",
+   8,
+   "ZiS-5 Truck (URSS)"
+  ],
+  [
+   "Pologne",
+   "Formation Anti-char",
+   2,
+   "Armata ppanc 37 mm wz.36 (Bofors)"
+  ],
+  [
+   "Pologne",
+   "Formation Anti-char",
+   3,
+   "45 mm M-42 (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Formation Anti-char",
+   4,
+   "ZiS-2 57mm (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Formation Anti aérienne",
+   2,
+   "Armata plot 40 mm wz.36 (Bofors) *"
+  ],
+  [
+   "Pologne",
+   "Formation Anti aérienne",
+   3,
+   "Wkm plot. 13,2 mm Hotchkiss wz.30 (analogie DShK) *"
+  ],
+  [
+   "Pologne",
+   "Formation Anti aérienne",
+   4,
+   "37mm AA (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Formation Anti aérienne",
+   5,
+   "85mm AA (URSS) **"
+  ],
+  [
+   "Pologne",
+   "Formation Anti aérienne",
+   6,
+   "12,7 mm DShK (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Reconnaissance",
+   2,
+   "TK-3 (tankette) *"
+  ],
+  [
+   "Pologne",
+   "Reconnaissance",
+   3,
+   "TKS (tankette) *"
+  ],
+  [
+   "Pologne",
+   "Reconnaissance",
+   4,
+   "Samochód pancerny wz.34 **"
+  ],
+  [
+   "Pologne",
+   "Reconnaissance",
+   5,
+   "Samochód pancerny wz.29 Ursus **"
+  ],
+  [
+   "Pologne",
+   "Reconnaissance",
+   6,
+   "BA-64 (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   2,
+   "PZL P.11c *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   3,
+   "PZL P.7a **"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   4,
+   "PZL.23 Karaś *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   5,
+   "PZL.37 Łoś **"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   6,
+   "Lublin R-XIII (reconnaissance) *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   7,
+   "RWD-8 (liaison) **"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   8,
+   "Yakovlev Yak-1B (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   9,
+   "Yakovlev Yak-9 (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   10,
+   "Ilyushin Il-2M (URSS) *"
+  ],
+  [
+   "Pologne",
+   "Support d'aviation",
+   11,
+   "Polikarpov Po-2 (bombardier de nuit) *"
+  ]
+ ],
+ "removedLegacy": [
+  [
+   "Allemagne",
+   "0",
+   ""
+  ],
+  [
+   "Allemagne",
+   "0",
+   ""
+  ]
+ ],
+ "gunClassEstimated": [
+  [
+   "Allemagne",
+   "3 cm Flak 103/38 (« Jaboschreck ») **",
+   30.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "ZiS-3 76mm",
+   76.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "82mm Mortar",
+   82.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "120mm Mortar",
+   120.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "160mm Mortar",
+   160.0,
+   "lourd"
+  ],
+  [
+   "URSS",
+   "85mm AA **",
+   85.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "76mm F-22 **",
+   76.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "122mm M-30 **",
+   122.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "152mm ML-20 **",
+   152.0,
+   "lourd"
+  ],
+  [
+   "URSS",
+   "76mm M1927/M1943 **",
+   76.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "76mm M1938 Montagne **",
+   76.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "76mm M1902/30 / USV **",
+   76.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "107mm M1910/30 **",
+   107.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "107mm M-60 **",
+   107.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "107mm Mortier M1938 **",
+   107.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "122mm A-19 **",
+   122.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "122mm M1909/37 / M1910/30 **",
+   122.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "152mm M1909/30 / M-10 / D-1 **",
+   152.0,
+   "lourd"
+  ],
+  [
+   "URSS",
+   "50mm Mortar",
+   50.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "ZiS-2 57mm",
+   57.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "BS-3 100mm **",
+   100.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "45mm M1932/M1937 **",
+   45.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "85mm D-44",
+   85.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "45 mm M1942 (M-42) **",
+   45.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "37 mm M1930 (1-K) **",
+   37.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "37mm AA **",
+   37.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "85mm AA **",
+   85.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "KS-19 100mm",
+   100.0,
+   "moyen"
+  ],
+  [
+   "URSS",
+   "25mm 72-K AA **",
+   25.0,
+   "léger"
+  ],
+  [
+   "URSS",
+   "76mm AA M1931/M1938 **",
+   76.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "Moździerz 81 mm wz.31 (Stokes-Brandt)",
+   81.4,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "Moździerz 46 mm wz.36 **",
+   50.0,
+   "léger"
+  ],
+  [
+   "Pologne",
+   "Haubica 100 mm wz.14/19 (Škoda) *",
+   100.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "Armata 105 mm wz.13 (Schneider) **",
+   105.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "Haubica 120 mm wz.78 (Saint-Chamond) **",
+   120.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "Haubica 155 mm wz.17 (Schneider) *",
+   155.0,
+   "lourd"
+  ],
+  [
+   "Pologne",
+   "Armata 75 mm wz.97 (Schneider) *",
+   75.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "ZiS-3 76mm (URSS) *",
+   76.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "82mm Mortar (URSS)",
+   82.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "120mm Mortar (URSS)",
+   120.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "122mm M-30 (URSS) *",
+   122.0,
+   "moyen"
+  ],
+  [
+   "Pologne",
+   "152mm ML-20 (URSS) **",
+   152.0,
+   "lourd"
+  ],
+  [
+   "Pologne",
+   "45 mm M-42 (URSS) *",
+   45.0,
+   "léger"
+  ],
+  [
+   "Pologne",
+   "ZiS-2 57mm (URSS) **",
+   57.0,
+   "léger"
+  ],
+  [
+   "Pologne",
+   "Armata plot 40 mm wz.36 (Bofors) *",
+   40.0,
+   "léger"
+  ],
+  [
+   "Pologne",
+   "37mm AA (URSS) *",
+   37.0,
+   "léger"
+  ],
+  [
+   "Pologne",
+   "85mm AA (URSS) **",
+   85.0,
+   "moyen"
+  ]
+ ],
+ "germanAir": [
+  [
+   "BV 141 A/B ** — Reco",
+   39,
+   47.0,
+   39.0,
+   39.0
+  ],
+  [
+   "BV 141 A/B ** — Reco (2)",
+   42,
+   51.0,
+   42.0,
+   42.0
+  ],
+  [
+   "Bf 109 A/B/C — Chasseur",
+   19,
+   23.0,
+   19.0,
+   19.0
+  ],
+  [
+   "Bf 109 A/B/C — Chasseur (2)",
+   27,
+   33.0,
+   27.0,
+   27.0
+  ],
+  [
+   "Bf 109 E-1",
+   43,
+   52.0,
+   43.0,
+   43.0
+  ],
+  [
+   "Bf 109 E-3/E-4/E-7",
+   35,
+   42.0,
+   35.0,
+   35.0
+  ],
+  [
+   "Bf 110 C-1/C-2",
+   41,
+   50.0,
+   41.0,
+   41.0
+  ],
+  [
+   "Bf 110 C-4",
+   41,
+   50.0,
+   41.0,
+   41.0
+  ],
+  [
+   "Do 17 E/F/Z **",
+   49,
+   59.0,
+   49.0,
+   49.0
+  ],
+  [
+   "Do 17 P(1 et 2) **",
+   49,
+   59.0,
+   49.0,
+   49.0
+  ],
+  [
+   "Do 17 Z-3 **",
+   52,
+   63.0,
+   52.0,
+   52.0
+  ],
+  [
+   "Do 215 B-4 **",
+   27,
+   33.0,
+   27.0,
+   27.0
+  ],
+  [
+   "Fi 156 C",
+   35,
+   42.0,
+   35.0,
+   35.0
+  ],
+  [
+   "He 111 H/P — Bombardier (4x500 kg)",
+   29,
+   35.0,
+   29.0,
+   29.0
+  ],
+  [
+   "He 111 H/P — Bombardier (2x1000 kg)",
+   29,
+   35.0,
+   29.0,
+   29.0
+  ],
+  [
+   "He 111 H/P — Reco",
+   49,
+   59.0,
+   49.0,
+   49.0
+  ],
+  [
+   "He 111 H/P — Bombardier (2)",
+   19,
+   23.0,
+   19.0,
+   19.0
+  ],
+  [
+   "He 111 H/P — Reco (2)",
+   14,
+   17.0,
+   14.0,
+   14.0
+  ],
+  [
+   "Hs 126 A/B",
+   29,
+   35.0,
+   29.0,
+   29.0
+  ],
+  [
+   "Hs 129 A-0/A-1 **",
+   45,
+   54.0,
+   45.0,
+   45.0
+  ],
+  [
+   "Ju 87 A-1",
+   29,
+   35.0,
+   29.0,
+   29.0
+  ],
+  [
+   "Ju 87 B-1",
+   29,
+   35.0,
+   29.0,
+   29.0
+  ],
+  [
+   "Ju 87 B-2",
+   29,
+   35.0,
+   29.0,
+   29.0
+  ],
+  [
+   "Ju 88 A",
+   39,
+   47.0,
+   39.0,
+   39.0
+  ],
+  [
+   "Bf 109 F-1/F-2",
+   34,
+   null,
+   41.0,
+   34.0
+  ],
+  [
+   "Bf 109 F-4",
+   37,
+   null,
+   45.0,
+   37.0
+  ],
+  [
+   "Bf 109 G-1",
+   24,
+   null,
+   29.0,
+   24.0
+  ],
+  [
+   "Bf 109 G-2",
+   40,
+   null,
+   48.0,
+   40.0
+  ],
+  [
+   "Bf 109 G-4",
+   35,
+   null,
+   42.0,
+   35.0
+  ],
+  [
+   "Bf 109 G-6",
+   35,
+   null,
+   42.0,
+   35.0
+  ],
+  [
+   "Bf 109 G-6 (R I) **",
+   38,
+   null,
+   46.0,
+   38.0
+  ],
+  [
+   "Bf 109 G-6 (R II) **",
+   32,
+   null,
+   39.0,
+   32.0
+  ],
+  [
+   "Bf 109 G-6 (R III) **",
+   32,
+   null,
+   39.0,
+   32.0
+  ],
+  [
+   "Bf 109 G-6 (R IV) **",
+   35,
+   null,
+   42.0,
+   35.0
+  ],
+  [
+   "Bf 109 G-6 (R VI) **",
+   38,
+   null,
+   46.0,
+   38.0
+  ],
+  [
+   "Bf 109 G-6 (U3) **",
+   52,
+   null,
+   63.0,
+   52.0
+  ],
+  [
+   "Bf 109 G-6 (U4) **",
+   32,
+   null,
+   39.0,
+   32.0
+  ],
+  [
+   "Bf 110 C-7",
+   41,
+   null,
+   50.0,
+   41.0
+  ],
+  [
+   "Bf 110 D-0/D-1",
+   61,
+   null,
+   74.0,
+   61.0
+  ],
+  [
+   "Bf 110 E-2",
+   41,
+   null,
+   50.0,
+   41.0
+  ],
+  [
+   "Bf 110 F-2",
+   41,
+   null,
+   50.0,
+   41.0
+  ],
+  [
+   "Bf 110 G-2",
+   41,
+   null,
+   50.0,
+   41.0
+  ],
+  [
+   "Bf 110 G-4",
+   46,
+   null,
+   56.0,
+   46.0
+  ],
+  [
+   "Do 217 E **",
+   48,
+   null,
+   58.0,
+   48.0
+  ],
+  [
+   "Do 217 J **",
+   53,
+   null,
+   64.0,
+   53.0
+  ],
+  [
+   "Do 217 M **",
+   42,
+   null,
+   51.0,
+   42.0
+  ],
+  [
+   "Do 217 N **",
+   62,
+   null,
+   75.0,
+   62.0
+  ],
+  [
+   "Fw 190 A",
+   43,
+   null,
+   52.0,
+   43.0
+  ],
+  [
+   "Fw 190 A-4",
+   38,
+   null,
+   46.0,
+   38.0
+  ],
+  [
+   "Fw 190 A-4 (U1)",
+   37,
+   null,
+   45.0,
+   37.0
+  ],
+  [
+   "Fw 190 A-6",
+   37,
+   null,
+   45.0,
+   37.0
+  ],
+  [
+   "Fw 190 A-7",
+   32,
+   null,
+   39.0,
+   32.0
+  ],
+  [
+   "Fw 190 F-1",
+   38,
+   null,
+   46.0,
+   38.0
+  ],
+  [
+   "Fw 190 G-1",
+   43,
+   null,
+   52.0,
+   43.0
+  ],
+  [
+   "He 111 H-16",
+   20,
+   null,
+   24.0,
+   20.0
+  ],
+  [
+   "He 111 H-16 (U)",
+   40,
+   null,
+   48.0,
+   40.0
+  ],
+  [
+   "He 111 H-20/H-22",
+   10,
+   null,
+   12.0,
+   10.0
+  ],
+  [
+   "Hs 129 B",
+   29,
+   null,
+   35.0,
+   29.0
+  ],
+  [
+   "Ju 188 E-1/E-2",
+   10,
+   null,
+   12.0,
+   10.0
+  ],
+  [
+   "Ju 188 F-1",
+   40,
+   null,
+   48.0,
+   40.0
+  ],
+  [
+   "Ju 87 D-1",
+   20,
+   null,
+   24.0,
+   20.0
+  ],
+  [
+   "Ju 87 D-3",
+   20,
+   null,
+   24.0,
+   20.0
+  ],
+  [
+   "Ju 87 D-5",
+   36,
+   null,
+   44.0,
+   36.0
+  ],
+  [
+   "Ju 87 G",
+   41,
+   null,
+   50.0,
+   41.0
+  ],
+  [
+   "Ju 88 A-14/A-15",
+   20,
+   null,
+   24.0,
+   20.0
+  ],
+  [
+   "Ju 88 A-17",
+   20,
+   null,
+   24.0,
+   20.0
+  ],
+  [
+   "Ju 88 C-6",
+   32,
+   null,
+   39.0,
+   32.0
+  ],
+  [
+   "Ju 88 D-4",
+   40,
+   null,
+   48.0,
+   40.0
+  ],
+  [
+   "Ju 88 G-1/G-6",
+   27,
+   null,
+   33.0,
+   27.0
+  ],
+  [
+   "Ju 88 P-1 **",
+   48,
+   null,
+   58.0,
+   48.0
+  ],
+  [
+   "Ju 88 S-1",
+   26,
+   null,
+   32.0,
+   26.0
+  ],
+  [
+   "Ju 88 T-1",
+   40,
+   null,
+   48.0,
+   40.0
+  ],
+  [
+   "Me 210 A-1 *",
+   30,
+   null,
+   36.0,
+   30.0
+  ],
+  [
+   "Me 410 A-1",
+   30,
+   null,
+   36.0,
+   30.0
+  ],
+  [
+   "Ar 234 B-1 **",
+   20,
+   null,
+   null,
+   24.0
+  ],
+  [
+   "Ar 234 B-2 **",
+   20,
+   null,
+   null,
+   24.0
+  ],
+  [
+   "Bf 109 G/K",
+   32,
+   null,
+   null,
+   39.0
+  ],
+  [
+   "Bf 109 G-8",
+   52,
+   null,
+   null,
+   63.0
+  ],
+  [
+   "Fw 190 D-9",
+   40,
+   null,
+   null,
+   48.0
+  ],
+  [
+   "Fw 190 F-8",
+   45,
+   null,
+   null,
+   54.0
+  ],
+  [
+   "Fw 190 G-8",
+   45,
+   null,
+   null,
+   54.0
+  ],
+  [
+   "He 162 A-2 **",
+   37,
+   null,
+   null,
+   45.0
+  ],
+  [
+   "Hs 129 B-3 **",
+   54,
+   null,
+   null,
+   65.0
+  ],
+  [
+   "Me 163 B-1 *",
+   35,
+   null,
+   null,
+   42.0
+  ],
+  [
+   "Me 262 A-1a",
+   51,
+   null,
+   null,
+   62.0
+  ],
+  [
+   "Me 262 A-1a/U3 (U3) **",
+   51,
+   null,
+   null,
+   62.0
+  ],
+  [
+   "Me 262 A-2a",
+   42,
+   null,
+   null,
+   51.0
+  ],
+  [
+   "Me 262 (K 50mm) ***",
+   41,
+   null,
+   null,
+   50.0
+  ],
+  [
+   "Me 410 B-2 (U4)",
+   43,
+   null,
+   null,
+   52.0
+  ],
+  [
+   "Ta 152 C/H **",
+   46,
+   null,
+   null,
+   56.0
+  ],
+  [
+   "Horten HO 229 ***",
+   45,
+   null,
+   null,
+   54.0
+  ]
+ ],
+ "groupMissingInPeriod": [],
+ "groupOutsidePeriodText": [
+  [
+   "Allemagne",
+   "Char léger",
+   2,
+   "Panzer I Ausf. A/B **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   3,
+   "Panzer I Ausf. F **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   4,
+   "Panzer II Ausf. A/B/C",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   5,
+   "Panzer II Ausf. F",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   6,
+   "Panzer II Ausf. J **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   7,
+   "Panzerkampfwagen 35(t) (LT vz.35, Tchécoslovaquie) **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   8,
+   "Panzerkampfwagen 38(t) (LT vz.38, Tchécoslovaquie) **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   9,
+   "Panzerkampfwagen 38H 735(f) (Hotchkiss H35/H39, France) *",
+   "Mid",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   14,
+   "Kleiner Panzerbefehlswagen Sd.Kfz. 265 (sur Pz I) **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   15,
+   "T-26 (737(r))",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   17,
+   "T-60 1940 (743(r))",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char léger",
+   18,
+   "T-60 1942 (743(r))",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   2,
+   "Panzer III Ausf. E/F",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   3,
+   "Panzer III Ausf. G/H",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   4,
+   "Panzer III Ausf. J",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   8,
+   "Panzer IV Ausf. A **",
+   "Mid",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   8,
+   "Panzer IV Ausf. A **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   9,
+   "Panzer IV Ausf. B/C",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   10,
+   "Panzer IV Ausf. D/E",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   11,
+   "Panzer IV Ausf. F1",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   22,
+   "Panzerkampfwagen 35S 739(f) (Somua S35, France) *",
+   "Mid",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   32,
+   "T-34/76 mod. 1940 (capturé URSS) *",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   38,
+   "Panzerbefehlswagen III Sd.Kfz. 266 **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   39,
+   "Panzer III Ausf. A/B/C **",
+   "Mid",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   39,
+   "Panzer III Ausf. A/B/C **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   40,
+   "Panzer III Ausf. D **",
+   "Mid",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   40,
+   "Panzer III Ausf. D **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   46,
+   "Panzerbefehlswagen III Sd.Kfz. 267 **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char moyen",
+   47,
+   "Panzerbefehlswagen III Sd.Kfz. 268 **",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char lourd",
+   16,
+   "SturmPzKpfw KV-2 754(r) (URSS) *",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char lourd",
+   17,
+   "PzKpfw Mk II 748(e) (Matilda II, Royaume-Uni) *",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char lourd",
+   18,
+   "PzKpfw Mk IV 750(e) (Churchill, Royaume-Uni) *",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Char lourd",
+   24,
+   "KV-1 mod. 1939 L-11 (capturé URSS) *",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Canon d'Assaut",
+   3,
+   "StuG III Ausf. A/B/C/D",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Canon d'Assaut",
+   4,
+   "StuG III Ausf. E",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Chasseurs de Chars",
+   2,
+   "StuG III Ausf. A/B",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Chasseurs de Chars",
+   3,
+   "StuG III Ausf. E",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "Allemagne",
+   "Chasseurs de Chars",
+   31,
+   "Panzerjäger I (4,7 cm Pak(t) auf Pz.Kpfw. I Ausf. B) *",
+   "Late",
+   "Réserve, Détachée"
+  ],
+  [
+   "URSS",
+   "Canon d’assaut",
+   8,
+   "Object 704 ***",
+   "Late",
+   "Garde soviétique"
+  ],
+  [
+   "URSS",
+   "Chasseur de char",
+   15,
+   "Object 704 ***",
+   "Late",
+   "Garde soviétique"
+  ],
+  [
+   "URSS",
+   "Formation d’appui feu",
+   9,
+   "Object 704 ***",
+   "Late",
+   "Garde soviétique"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   2,
+   "Light Tank Mk VI",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   2,
+   "Light Tank Mk VI",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   3,
+   "Matilda I (A11) *",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   3,
+   "Matilda I (A11) *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char léger",
+   4,
+   "Stuart I (Honey)",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   2,
+   "Cruiser Mk I (A9) *",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   2,
+   "Cruiser Mk I (A9) *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   3,
+   "Cruiser Mk I (A9) CS **",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   3,
+   "Cruiser Mk I (A9) CS **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   4,
+   "Cruiser Mk II (A10) *",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   4,
+   "Cruiser Mk II (A10) *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   5,
+   "Cruiser Mk II (A10) CS **",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   5,
+   "Cruiser Mk II (A10) CS **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   6,
+   "Cruiser Mk III (A13) **",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   6,
+   "Cruiser Mk III (A13) **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   7,
+   "Cruiser Mk III (A13) CS **",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   7,
+   "Cruiser Mk III (A13) CS **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   8,
+   "Cruiser Mk IV (A13 Mk II) *",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   8,
+   "Cruiser Mk IV (A13 Mk II) *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   9,
+   "Covenanter",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   9,
+   "Covenanter",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   10,
+   "Crusader Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   11,
+   "Crusader Mk III",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   12,
+   "Matilda II",
+   "Late",
+   "Asie-Pacifique, Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   13,
+   "Matilda II CS *",
+   "Late",
+   "Asie-Pacifique, Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   14,
+   "Valentine Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   15,
+   "Valentine Mk III",
+   "Late",
+   "Asie-Pacifique, Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   19,
+   "Ram Mk I **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   20,
+   "Ram Mk II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   23,
+   "Cavalier *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char moyen",
+   24,
+   "Centaur *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Char lourd",
+   13,
+   "Churchill Oke ***",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   3,
+   "Churchill Gun Carrier **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   10,
+   "Deacon *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Chasseurs de Chars",
+   11,
+   "2-pdr Portee *",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   2,
+   "Light Tank Mk VI",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   2,
+   "Light Tank Mk VI",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   14,
+   "LRDG Patrol Truck (MG) **",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   15,
+   "LRDG Gun Truck (20 mm) ***",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Reconnaissance",
+   16,
+   "LRDG Gun Truck (2-pdr portee) ***",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   2,
+   "Albacore Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   3,
+   "Anson Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   4,
+   "Battle Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   5,
+   "Beaufort Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   6,
+   "Blenheim Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   7,
+   "Blenheim Mk IV",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   8,
+   "Bolingbroke Mk IV",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   9,
+   "Defiant Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   10,
+   "Gladiator Mk I/II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   11,
+   "Hampden Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   12,
+   "Hudson Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   13,
+   "Hudson Mk II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   14,
+   "Hurricane Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   15,
+   "Hurricane Mk I (Trop)",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   16,
+   "Hurricane Mk IIA",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   17,
+   "Lysander Mk I/II/III",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   18,
+   "Manchester Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   19,
+   "Martlet/Wildcat Mk I–VI",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   20,
+   "Maryland Mk I/II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   21,
+   "Skua Mk II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   22,
+   "Spitfire Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   23,
+   "Spitfire Mk II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   24,
+   "Spitfire PR PR Mk I/II (field)",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   25,
+   "Spitfire PR PR Mk IV",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   26,
+   "Sunderland Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   27,
+   "Swordfish Mk I",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   28,
+   "Walrus Mk I/II",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   29,
+   "Wellington Mk IC",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   30,
+   "Whirlwind Mk I ***",
+   "Mid",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   30,
+   "Whirlwind Mk I ***",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   31,
+   "Whitley Mk V",
+   "Late",
+   "Réserve"
+  ],
+  [
+   "Commonwealth",
+   "Support d'aviation",
+   82,
+   "Firefly Mk I ***",
+   "Late",
+   "Réserve"
+  ]
+ ],
+ "baremeChanges": [
+  "support.Anti-aérien : None -> 5.0 (V3.60)",
+  "vehicleOptions.Reco : 10.0 -> 5.0 (V3.60)",
+  "vehicleOptions.Blindage improvisé caisse frontale : None -> 5.0 (V3.60)",
+  "vehicleOptions.Blindage improvisé caisse latérale : None -> 5.0 (V3.60)",
+  "vehicleOptions.Blindage improvisé tourelle frontal & latérale : None -> 5.0 (V3.60)",
+  "vehicleOptions.Schürzen caisse latérale : None -> 5.0 (V3.60)",
+  "vehicleOptions.Schürzen tourelle frontale  & Latérale : None -> 5.0 (V3.60)",
+  "vehicleOptions.Hypervélocité : None -> 3.0 (V3.60)",
+  "vehicleOptions.Hypovélocité : None -> -3.0 (V3.60)",
+  "vehicleOptions.Reconnaissance : 10 -> 5.0 (alias Reco)",
+  "vehicleOptions.Plateforme de réparation : 7 -> 12.0 (alias Plateforme de Réparation)",
+  "gunOptions.Hypervélocité : None -> 3.0 (V3.60)",
+  "gunOptions.Hypovélocité : None -> -3.0 (V3.60)"
+ ]
+}

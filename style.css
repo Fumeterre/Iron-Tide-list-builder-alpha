@@ -84,3 +84,5 @@ body[data-war-period] input,body[data-war-period] select{background:#202a2b;bord
 .option-category>summary{cursor:pointer;padding:.25rem}
 .option-category .options{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.35rem;padding:.5rem 0}
 @media(max-width:650px){.option-category .options{grid-template-columns:1fr}}
+.corp.nation-uk{--nation-bg:#2b3546;--nation-border:#7f93b3;--nation-accent:#c3d2ea;--nation-surface:#232c3b}
+.corp.nation-pl{--nation-bg:#41302f;--nation-border:#b07f7a;--nation-accent:#ebc1bc;--nation-surface:#352626}
