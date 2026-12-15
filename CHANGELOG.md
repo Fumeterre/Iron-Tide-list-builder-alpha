@@ -1,5 +1,24 @@
 # Journal des versions
 
+## V4.3
+- **Formations détachées** : une unité détachée rend toute sa formation détachée. Limite : 3 formations
+  détachées par groupe de combat (corps) ; plusieurs unités détachées dans une même formation comptent pour une.
+  Réserve soviétique : 2. Les formations détachées sont marquées « Détachée » ; le dépassement est signalé.
+
+## V4.2 — OdB Allemagne V12.6, URSS V11.4, UK-CA V1.6, Pologne V1.2
+- Catalogue : Allemagne 392, URSS 234, Commonwealth 350, Pologne 59 (982 identifiants conservés, 53 nouvelles lignes).
+- Feuille « Formation Support aérien » lue pour les 4 nations (budgets de l’OdB ; l’ancien calcul depuis SOURCE AVIATION
+  n’est plus utilisé). Catégories : Chasse, Attaque, Bombardier, Reco.
+- **Pré-War (1936-38)** et **Weird War (1946-49)** : nouvelles périodes, avec budgets et colonnes « Groupe Pré-War » /
+  « Groupe Weird War ». Les compagnies allemandes de l’OdB Word appliquent 1939 avant-guerre et 1945 après.
+- **Affectations** : Allemagne Grenadier / Panzergrenadier / Fallschirmjäger / Gebirgsjäger (sans recul, canons de montagne) ;
+  URSS + Troupes aéroportées / Fusiliers de montagne ; Commonwealth « Compagnie d’infanterie / blindée » ; groupe Polonais.
+  Fallschirmjäger, Gebirgsjäger, aéroportés et montagne ont aussi accès aux références de l’infanterie de ligne.
+- **Détachée** : une unité détachée rejoint n’importe quel groupe et n’importe quelle compagnie (affectation ignorée) ;
+  limite de 3 par liste (remplacée en V4.3 par 3 formations détachées par groupe de combat). Les choix détachés sont marqués « détachée ».
+- Doublons allemands supprimés / fusionnés / renommés : les anciens identifiants sont redirigés (listes sauvegardées lisibles).
+- Théâtre « À vérifier » (18 appareils allemands) : ouvert sur tous les fronts et signalé sur la fiche.
+
 ## V4.1
 - **Affectation allemande** (Grenadier / Panzergrenadier) choisie par le joueur avec le groupe, et filtrée
   par la colonne « Affectation de formation » : les références « Pzgrenadier » seules (Sd.Kfz. 250/251,
