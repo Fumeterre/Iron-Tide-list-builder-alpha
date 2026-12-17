@@ -290,6 +290,22 @@ def import_nation(path, nation, code, legacy, used_ids, audit):
                     audit['groupMissingInPeriod'].append([nation, ws.title, i, name, p])
                 if c is not None and groups[p] and p not in ptext and p != 'Weird':
                     audit['groupOutsidePeriodText'].append([nation, ws.title, i, name, p, ', '.join(groups[p])])
+            # Commonwealth (V4.4, demande du 15/12/2026) : les chars disponibles en 1945 le restent en 1946
+            # (Weird War) pour les mêmes groupes. Budget Weird manquant = indice de période V3.60
+            # (introduction ×1,2 ; +1 et +2 périodes ×1 ; au-delà obsolète ×0,6 ; arrondi supérieur).
+            if nation == 'Commonwealth' and primary in ('light', 'medium', 'heavy') and costs['Late'] is not None:
+                before = list(groups['Weird'])
+                groups['Weird'] = before + [x for x in groups['Late'] if x not in before]
+                w = num(g(r, BUDGET_COLS['Weird']))
+                computed = False
+                if w is None:
+                    base_c = num(g(r, 'Budget base V3.5')) or costs['Late']
+                    i0 = next(k for k, p in enumerate(PERIODS[:4]) if costs[p] is not None)
+                    coef = 1 if (4 - i0) <= 2 else 0.6
+                    w = float(-(-base_c * coef // 1)); computed = True
+                costs['Weird'] = w
+                if groups['Weird'] != before or computed:
+                    audit['ukWeirdTanks'].append([ws.title, name, w, 'calculé' if computed else 'OdB', ', '.join(groups['Weird'])])
             affect = txt(g(r, 'Affectation de formation'))
             corps = []
             # « Détachée » dans l'affectation : la référence peut rejoindre toute compagnie.
@@ -575,7 +591,7 @@ def main():
         legacy_ids[(x['nation'], norm(x['name']), norm(x.get('source')))].append(x['id'])
         legacy_ids[(x['nation'], norm(x['name']), None)].append(x['id'])
     audit = {'generated': datetime.date.today().isoformat(), 'sources': {}, 'counts': {}, 'reusedIds': 0,
-             'newEntries': [], 'removedLegacy': [], 'gunClassEstimated': [], 'germanAir': [], 'theaterToCheck': [], 'groupMissingInPeriod': [], 'groupOutsidePeriodText': []}
+             'newEntries': [], 'removedLegacy': [], 'gunClassEstimated': [], 'germanAir': [], 'ukWeirdTanks': [], 'theaterToCheck': [], 'groupMissingInPeriod': [], 'groupOutsidePeriodText': []}
     catalogue, used = [], set()
     for nation, code, key in NATIONS:
         p = find_workbook(a.odb_dir, key)
