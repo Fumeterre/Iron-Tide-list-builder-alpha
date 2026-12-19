@@ -212,7 +212,7 @@ def parse_supports(raw):
 
 def find_workbook(directory, key):
     for p in sorted(Path(directory).glob('*.xlsx')):
-        if key in norm(p.name).replace(' ', '_'):
+        if key in norm(p.name).replace(' ', '_') or (key == 'uk_ca' and 'commonwealth' in norm(p.name)):
             return p
     return None
 
@@ -262,7 +262,15 @@ def import_nation(path, nation, code, legacy, used_ids, audit):
             if m:
                 gun_class = {'leger': 'léger', 'moyen': 'moyen', 'lourd': 'lourd'}[m.group(1)]
             portable = re.search(r'mortier|mortar|mozdzierz|granatwerfer|grw', norm(typ + ' ' + name))
-            if ent_kind == 'gun' and size in ('', '-') and ('tracte' in norm(typ) or gun_class or portable):
+            # Vocabulaire Type OdB du 15/12/2026 : « Canon / Mortier / Roquette léger|moyen|lourd »
+            # (pièces sans véhicule ; les automoteurs sont « Canon automoteur … »).
+            m_typ = re.match(r'(canon|mortier|roquette)s?\s+(leger|moyen|lourd)\b', norm(typ))
+            if m_typ and not gun_class:
+                gun_class = {'leger': 'léger', 'moyen': 'moyen', 'lourd': 'lourd'}[m_typ.group(2)]
+            towed_typ = bool(m_typ) and m_typ.group(1) in ('canon', 'mortier')
+            if ent_kind == 'gun' and size in ('', '-') and ('tracte' in norm(typ) or towed_typ or (gun_class and not m_typ) or portable):
+                mounting = 'tracté'
+            if norm(mounting) == 'tracte':
                 mounting = 'tracté'
             gun_class_estimated = False
             if mounting == 'tracté' and not gun_class:
@@ -557,6 +565,15 @@ def build_baremes(budget_path, legacy):
     for k, v in zip(labels[1:], values[1:]):
         if k:
             setv('morale', str(k).strip(), v)
+    # Munitions (Budget V3.60, feuille MUNITIONS) : [si constante, si optionnelle].
+    if 'MUNITIONS' in wb.sheetnames:
+        ammo = {}
+        for r in list(wb['MUNITIONS'].iter_rows(values_only=True))[1:]:
+            if r and r[0]:
+                ammo[str(r[0]).strip()] = [as_num(r[1]), as_num(r[2]) if len(r) > 2 else None]
+        B['ammo'] = ammo
+        if ammo.get('Roquettes Tulip', [None, None])[1] is not None:
+            setv('vehicleOptions', 'Roquettes Tulip', ammo['Roquettes Tulip'][1], 'MUNITIONS (optionnelle)')
     fc = sheet_pairs(wb, 'FIRECRACKER')
     for k, v in fc.items():
         m = re.search(r'\((\d\+)\)', k)
@@ -614,6 +631,13 @@ def main():
         nid = by_name.get((x['nation'], norm(target)))
         if nid:
             aliases[x['id']] = nid
+    # Conserver les redirections des imports précédents (chaînes résolues vers l'identifiant actuel).
+    kept_ids = {x['id'] for x in catalogue}
+    for old, new in (legacy.get('idAliases') or {}).items():
+        while new in aliases and new not in kept_ids:
+            new = aliases[new]
+        if old not in kept_ids and old not in aliases:
+            aliases[old] = new
     audit['idAliases'] = aliases
     audit['removedLegacy'] = [[x['nation'], x['name'], x.get('source')] for x in legacy['catalogue'] if x['id'] not in kept]
     baremes, changes = build_baremes(find_workbook(a.odb_dir, 'budget_detaille'), legacy.get('baremes') or {})
