@@ -1,7 +1,7 @@
 /* Iron Tide Army Builder — local-first, sans serveur.
  * Données : data.js (généré par tools/import_odb.py depuis les OdB Excel V3.60 et le Budget détaillé V3.60). */
 'use strict';
-const APP_VERSION='V4.7',DATA_VERSION=(window.IRON_TIDE_DATA?.meta?.version)||'V3.60';
+const APP_VERSION='V4.8',DATA_VERSION=(window.IRON_TIDE_DATA?.meta?.version)||'V3.60';
 const $=id=>document.getElementById(id), E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const id=()=>Math.random().toString(36).slice(2,11),money=n=>Number.isFinite(n)?`${Math.round(n*100)/100} pts`:'prix indisponible';
 // data.js expose window.IRON_TIDE_DATA ; repli sur les anciens blocs JSON intégrés à index.html.
@@ -41,7 +41,12 @@ const normalizeExp=v=>typeof v==='string'&&/^entra[iî]n[eé]$/i.test(v.trim())?
 const opts=(arr,val)=>arr.map(x=>{let [v,label]=Array.isArray(x)?x:[x,x];return `<option value="${E(v)}" ${String(v)===String(normalizeExp(val))?'selected':''}>${E(label)}</option>`}).join('');
 const sel=(key,arr,val,extra='')=>`<select data-action="${key}" ${extra}>${opts(arr,val)}</select>`;
 const field=(name,action,value,typ='text',extra='')=>`<label>${name}<input data-action="${action}" type="${typ}" value="${E(value)}" ${extra}></label>`;
-const chk=(label,act,checked,extra='')=>`<label class="check"><input type="checkbox" data-action="${act}" ${checked?'checked':''} ${extra}>${label}</label>`;
+// V4.8 : les options sont des boutons bascule (la case à cocher reste dans le bouton, masquée, pour le clavier
+// et les gestionnaires « change »). Le prix final « (+N pts) » est affiché en pastille à droite du nom.
+function optParts(label){const m=String(label).match(/^(.*?)\s*\(((?:\+|−|-)\s*[^()]*|0 pt[s]?)\)(.*)$/);return m?{name:m[1],price:m[2],rest:m[3].replace(/^\s*·\s*/,'')}:{name:label,price:'',rest:''}}
+function optButtonInner(label){const p=optParts(label);return `<span class="opt-name">${p.name}${p.rest?`<small>${p.rest}</small>`:''}</span>${p.price?`<span class="opt-price">${p.price}</span>`:''}`}
+const chk=(label,act,checked,extra='')=>`<label class="opt-btn${checked?' on':''}"><input type="checkbox" class="opt-input" data-action="${act}" ${checked?'checked':''} ${extra}>${optButtonInner(label)}</label>`;
+const optStatic=(label,kind,title='')=>`<span class="opt-btn ${kind}"${title?` title="${title}"`:''}>${optButtonInner(label)}</span>`;
 const mkUnit=()=>({id:id(),type:'Ligne',command:false,exp:null,morale:null,osc:false,fan:false,as:false,options:[],transportId:''});
 const mkFormation=(kind,corpId)=>({id:id(),corpId,kind,name:KINDS[kind],exp:'Vétéran',morale:'Vaillant',osc:false,fan:false,units:[],structure:kind==='reserve'?'reserve':['scout','horseScout'].includes(kind)?'scout':kind==='sniper'?'sniper':'standard',size:'standard',infType:'Ligne',engineer:false,reinforceEngineer:false,sections:[],hq:mkUnit(),reserveUnits:[],scoutSource:'',scoutType:'Ligne',scoutCount:3,sniperCount:2,sniperHQ:'Réserve',models:[],support:[],obs:false,command:false,forts:[]});
 const isInf=f=>['inf','cav','genie','reserve','scout','horseScout','sniper'].includes(f.kind),isGun=f=>['at','art','aa'].includes(f.kind),isArmor=f=>['light','medium','heavy','assault','td'].includes(f.kind);
@@ -90,7 +95,7 @@ function armorExtraPrice(m,x){if(!tankArmorEligible(x)||!ARMOR_ZONES[m.armorExtr
 function armorExtraMarkup(f,m,x){
  if(!tankArmorEligible(x))return '';
  const current=m.armorExtra||'',zones=armorZones(m),eligible=Object.keys(ARMOR_ZONES).filter(k=>allowedVehicleOption(x,k)&&(odbOptionalEquipment(x,k)||isExtraAllowed(x,k)||current===k));
- const entries=eligible.map(k=>`<div class="unit"><b>${E(k)}</b><div class="options">${ARMOR_ZONES[k].map(([z,label])=>armorZoneIncluded(x,k,z)?`<label class="muted"><input type="checkbox" checked disabled> ${E(k)} · ${E(label)} (de série)</label>`:chk(`${E(k)} · ${E(label)} (+${money(armorZonePrice(k,z))})`,'armorZone',current===k&&zones.includes(z),`data-f="${f.id}" data-m="${m.id}" data-value="${E(k)}" data-zone="${z}"`)).join('')}</div></div>`);
+ const entries=eligible.map(k=>`<div class="unit"><b>${E(k)}</b><div class="options">${ARMOR_ZONES[k].map(([z,label])=>armorZoneIncluded(x,k,z)?optStatic(`${E(k)} · ${E(label)} <small>de série</small>`,'included'):chk(`${E(k)} · ${E(label)} (+${money(armorZonePrice(k,z))})`,'armorZone',current===k&&zones.includes(z),`data-f="${f.id}" data-m="${m.id}" data-value="${E(k)}" data-zone="${z}"`)).join('')}</div></div>`);
  return entries.length?`<details class="unit"><summary>Blindage optionnel — par zone (Budget V3.60)</summary>${entries.join('')}<p class="muted">Une seule catégorie de blindage additionnel à la fois ; chaque zone cochée est facturée. Schürzen : Allemagne uniquement, à partir de 1943.</p></details>`:'';
 }
 function engineerCargoPrice(m,x){if(!(m.options||[]).includes('Équipement génie')||!allowedVehicleOption(x,'Équipement génie'))return 0;const qty=(v,max)=>Math.max(0,Math.min(max,Math.trunc(Number(v)||0)));return qty(m.engineerPanzerfaust,3)*(B.infOptions['Panzerfaust']||0)+qty(m.engineerCharges,2)*(B.infOptions['Charge explosive']||B.infOptions['Charges explosives']||0)}
@@ -921,9 +926,9 @@ function modelOptionMarkup(x,m,availableOpts,f){
  // V4.7 : toutes les entrées de la colonne « Équipement additionnel » de l'OdB, puis les options de règle
  // (Zimmerit, Stabilisateur, Roquettes Tulip, Optique IR générique) quand l'OdB ne les cite pas.
  const odb=odbExtraOptions(x),hasIr=odb.some(o=>o.kind==='ir');
- const odbEntries=odb.map(o=>{if(equipmentIncluded(x,o.label))return `<label class="muted"><input type="checkbox" checked disabled> ${E(o.label)} (de série, inclus)</label>`;
-  if(o.price==null)return `<label class="muted" title="Aucune ligne correspondante au Budget détaillé V3.60"><input type="checkbox" disabled> ${E(o.label)} (tarif à compléter au budget)</label>`;
-  if(!o.avail)return `<label class="muted"><input type="checkbox" disabled> ${E(o.label)} (hors période)</label>`;
+ const odbEntries=odb.map(o=>{if(equipmentIncluded(x,o.label))return optStatic(`${E(o.label)} <small>de série</small>`,'included');
+  if(o.price==null)return optStatic(`${E(o.label)} <small>tarif à compléter au budget</small>`,'blocked','Aucune ligne correspondante au Budget détaillé V3.60');
+  if(!o.avail)return optStatic(`${E(o.label)} <small>hors période</small>`,'blocked');
   return chk(`${E(o.label)}${o.rarity?' — rareté '+'*'.repeat(o.rarity):''} (${o.price?'+'+money(o.price):'0 pt'})${o.note?' · '+E(o.note):''}`,'modelOption',(m.options||[]).some(k=>normEquipment(k)===normEquipment(o.value)),`data-f="${f.id}" data-m="${m.id}" data-value="${E(o.value)}"`)});
  const eligible=opts.filter(k=>['Zimmerit','Stabilisateur','Roquettes Tulip',...(hasIr?[]:['Optique IR'])].includes(k)&&!odbExtra(x,k)&&allowedVehicleOption(x,k));
  const entries=[...odbEntries,...eligible.map(k=>{
