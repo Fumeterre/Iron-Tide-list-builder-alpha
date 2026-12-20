@@ -1,7 +1,7 @@
 /* Iron Tide Army Builder — local-first, sans serveur.
  * Données : data.js (généré par tools/import_odb.py depuis les OdB Excel V3.60 et le Budget détaillé V3.60). */
 'use strict';
-const APP_VERSION='V4.8',DATA_VERSION=(window.IRON_TIDE_DATA?.meta?.version)||'V3.60';
+const APP_VERSION='V4.9',DATA_VERSION=(window.IRON_TIDE_DATA?.meta?.version)||'V3.60';
 const $=id=>document.getElementById(id), E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const id=()=>Math.random().toString(36).slice(2,11),money=n=>Number.isFinite(n)?`${Math.round(n*100)/100} pts`:'prix indisponible';
 // data.js expose window.IRON_TIDE_DATA ; repli sur les anciens blocs JSON intégrés à index.html.
@@ -700,6 +700,19 @@ function odbPeriodOk(label){const t=String(label).toLowerCase(),y=Number(state.y
  const per=t.match(/\(([^()]*(?:early|mid|late)[^()]*)\)/i);if(per){const s=per[1];const ok={Pre:/early/.test(s),Early:/early/.test(s),Mid:/mid/.test(s),Late:/late/.test(s),Weird:/late/.test(s)};return !!ok[p]}
  return true}
 const BUDGET_ALIASES=[[/^dispositif amphibie|^amphibie/i,'Amphibie'],[/^plate-?forme radio/i,'Plateforme radio'],[/^plate-?forme (de )?r[eé]paration/i,'Plateforme de réparation'],[/^plate-?forme (de )?tir/i,'Plateforme de Tir'],[/^[eé]quipement de g[eé]nie/i,'Equipement de génie']];
+// V4.9 — barème VEHICULE / CANON AC / PUISSANCE FEU du Budget détaillé V3.60.
+const TRACTION_PTS={'Hippomobile':0,'Roue':3,'Semi-chenillé':5,'Chenillé':10,'Chenille ou Roue':12};
+const PDF_DIE_PTS={D6:3,D8:5,D10:7};
+const MAIN_WEAPON_PTS={canon:15,obusier:10};
+function tractionKey(t){t=normEquipment(t||'');if(/chenille ou roue/.test(t))return 'Chenille ou Roue';if(/semi/.test(t))return 'Semi-chenillé';if(/chenill/.test(t))return 'Chenillé';if(/roue/.test(t))return 'Roue';if(/hippo/.test(t))return 'Hippomobile';return null}
+function firepowerPts(s){let n=0;for(const m of String(s||'').matchAll(/(\d*)\s*D(6|8|10)/gi))n+=(Number(m[1])||1)*PDF_DIE_PTS['D'+m[2]];return n}
+// « canon supplémentaire = prix canon » : armement (Canon 15 / Obusier-Roquette-Mortier 10) + coût AC + PdF de la catégorie.
+function gunCategoryRef(label){const name=normEquipment(label.replace(/\([^()]*\)/g,' '));
+ let r=DB.find(y=>y.convertedGun&&y.gunAC!==''&&y.firepower&&normEquipment(y.weapon||'')===name);if(r)return r;
+ const cal=label.match(/(\d+(?:[.,]\d+)?)\s*(mm|cm)/i);if(!cal)return null;let mm=Number(cal[1].replace(',','.'))*(cal[2].toLowerCase()==='cm'?10:1);
+ const suf=/roquette/i.test(label)?'Ro':/mortier/i.test(label)?'Mo':/obusier|haubitze/i.test(label)?'ob':'L';
+ return DB.find(y=>y.convertedGun===`${mm}${suf}`&&y.gunAC!==''&&y.firepower)||null}
+function gunCategoryPrice(ref){if(!ref)return null;const cat=ref.convertedGun;const arm=/(Ro|Mo|ob)$/.test(cat)?MAIN_WEAPON_PTS.obusier:MAIN_WEAPON_PTS.canon;return arm+(B.canonAC[String(Number(ref.gunAC)||0)]??0)+firepowerPts(ref.firepower)}
 function budgetKeyFor(x,label){{const al=BUDGET_ALIASES.find(([re])=>re.test(label.trim()));if(al&&(B.vehicleOptions[al[1]]!=null||B.gunOptions[al[1]]!=null))return al[1]}const n=normEquipment(label.replace(/\([^()]*\)/g,' ')),nf=normEquipment(label);const keys=[...new Set([...Object.keys(B.vehicleOptions),...Object.keys(B.gunOptions)])].filter(k=>!GENERIC_MG_KEY.test(k)&&!/^\//.test(k.trim()));
  let best=null;for(const k of keys){const nk=normEquipment(k);if(!nk)continue;if((n===nk||nf===nk||n.startsWith(nk+' ')||n.startsWith(nk))&&(!best||nk.length>normEquipment(best).length))best=k}return best}
 const _odbCache=new Map();
@@ -713,6 +726,8 @@ function odbExtraOptions(x){if(!x||x.kind==='air')return [];const ck=x.id+'|'+st
    (weapons.length?weapons:['']).forEach(w=>push({value:w?`Optique IR (${w})`:'Optique IR',label:w?`Optique IR (${w})`:'Optique IR',price:p,avail,kind:'ir'}));continue}
   const am=AMMO_ALIASES.find(([re])=>re.test(label));if(am){const k=am[1];const row=B.ammo?.[k];const p=row?row[1]:(['HE','AP'].includes(k)?0:null);push({value:label,label,price:p,avail,kind:'ammo',note:row?`munition ${k}, barème MUNITIONS`:(p===0?'munition standard, sans ligne au barème':'')});continue}
   const pts=label.match(/\+\s*(\d+)\s*points?/i);if(pts){push({value:label,label,price:Number(pts[1]),avail,kind:'points'});continue}
+  if(/^semi-?chenill/i.test(label)){const cur=TRACTION_PTS[tractionKey(x.traction||x.mounting)]??TRACTION_PTS.Roue;push({value:label,label,price:Math.max(0,TRACTION_PTS['Semi-chenillé']-cur),avail,kind:'budget',note:'traction semi-chenillée (5) au lieu de '+(tractionKey(x.traction||x.mounting)||'Roue').toLowerCase()+' ('+cur+')'});continue}
+  if(/(\d+(?:[.,]\d+)?)\s*(mm|cm)\b/i.test(label)&&/kwk|pak|flak|canon|roquette|mortier|obusier/i.test(label)){const ref=gunCategoryRef(label);if(ref){push({value:label,label,price:gunCategoryPrice(ref),avail,rarity:stars,kind:'gun',note:'canon supplémentaire, catégorie '+ref.convertedGun+' (AC '+ref.gunAC+', PdF '+ref.firepower+')'});continue}}
   if(/^charges? explosives?$/i.test(label)){push({value:label,label,price:B.infOptions['Charge explosive']??null,avail,kind:'inf'});continue}
   if(/panzerfaust/i.test(label)){push({value:label,label,price:B.infOptions.Panzerfaust??10,avail,kind:'inf'});continue}
   if(/^piat\b/i.test(label)){push({value:label,label,price:supportPrice('PIAT')??null,avail,kind:'inf'});continue}
